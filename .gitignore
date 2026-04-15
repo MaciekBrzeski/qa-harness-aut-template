@@ -1,0 +1,4 @@
+.env
+seed/.restored
+*.log
+.DS_Store
